@@ -1,0 +1,33 @@
+{
+  "name": "smartdine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartDine — Premium Full-Stack QR-Based Restaurant Ordering & Management System",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c yellow,green \"npm --workspace=backend run dev\" \"npm --workspace=frontend run dev\"",
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "seed": "npm --workspace=backend run seed",
+    "create-admin": "npm --workspace=backend run create-admin",
+    "build": "npm --workspace=backend run build && npm --workspace=frontend run build",
+    "lint": "npm --workspace=backend run lint && npm --workspace=frontend run lint",
+    "test": "npm --workspace=backend run test && npm --workspace=frontend run test",
+    "test:e2e": "npm --workspace=frontend run test:e2e"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "overrides": {
+    "ws": "8.23.1",
+    "engine.io-client": {
+      "ws": "8.23.1"
+    }
+  }
+}

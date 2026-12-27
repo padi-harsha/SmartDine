@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs & Test Reports
+*.log
+npm-debug.log*
+coverage/
+playwright-report/
+test-results/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Temp image sources before WebP optimization
+tmp-images/
+*.tsbuildinfo
+
+.env.*
+!.env.example
